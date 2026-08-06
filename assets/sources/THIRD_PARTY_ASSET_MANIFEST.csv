@@ -1,0 +1,4 @@
+asset_id,type,coverage,source,author,license,url,included,notes
+3d-e46-family-merc-tv,3D model,"Pre-facelift/facelift Sedan, Touring, Coupe, M3, CSL, GTR",Sketchfab,Merc_TV,CC BY (verify on source page),https://sketchfab.com/3d-models/bmw-3-series-e46-1998-2005-f11b5fabe86c49afa54f4998dad8777a,No,"Best candidate for family coverage; requires optimization, semantic node split and additional Cabrio/Compact work."
+3d-e46-facelift-merc-tv,3D model,Facelift E46 range,Sketchfab,Merc_TV,CC BY (verify on source page),https://sketchfab.com/3d-models/bmw-3-series-e46-1998-2006-2e32a3e273ab482b83970603539de06a,No,Useful alternate source and facelift reference.
+3d-e46-sedan-330i,3D model,Sedan 330i,Sketchfab,Merc_TV,CC BY (verify on source page),https://sketchfab.com/3d-models/junk-builds-bmw-e46-sedan-330i-f7f80b334d3443ec85e71a8c2b5ab3d2,No,Optional sedan reference. High triangle count; not web-ready.

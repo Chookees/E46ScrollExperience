@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E46 Scroll Experience — Attribution</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --text: #f4f7f8;
+        --muted: rgba(244, 247, 248, 0.62);
+        --line: rgba(244, 247, 248, 0.16);
+      }
+      body {
+        margin: 0;
+        font-family: "Helvetica Neue", "Arial Narrow", sans-serif;
+        background: #07090b;
+        color: var(--text);
+        line-height: 1.55;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      h1 {
+        font-weight: 400;
+        letter-spacing: -0.03em;
+      }
+      h2 {
+        margin-top: 2.5rem;
+        font-size: 1.1rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        font-family: ui-monospace, Consolas, monospace;
+        color: var(--muted);
+      }
+      a {
+        color: var(--text);
+      }
+      .meta {
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 2rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="meta"><a href="/">← E46 Experience</a></p>
+      <h1>Sources &amp; licenses</h1>
+      <p>
+        Independent editorial / fan project. Not affiliated with, endorsed by, or sponsored by BMW AG.
+        No trademark rights are granted. Text wordmark only — no official BMW roundel is used.
+      </p>
+
+      <h2>Project code &amp; package assets</h2>
+      <p>
+        Original code, documentation, SVGs, JSON and GLSL created for this package may be used and
+        modified by the recipient for this project. See repository <code>LICENSE_NOTES.md</code>.
+      </p>
+
+      <h2>3D models</h2>
+      <p>
+        Photoreal production GLBs are <strong>not included</strong>. Download and license third-party
+        models separately. Candidates (verify license on source page before use):
+      </p>
+      <ul>
+        <li>
+          Merc_TV — BMW 3 Series E46 1998–2005 (Sketchfab) —
+          <a href="https://sketchfab.com/3d-models/bmw-3-series-e46-1998-2005-f11b5fabe86c49afa54f4998dad8777a"
+            >source</a
+          >
+          — license: CC BY (verify)
+        </li>
+        <li>
+          Merc_TV — BMW 3 Series E46 1998–2006 facelift range (Sketchfab) —
+          <a href="https://sketchfab.com/3d-models/bmw-3-series-e46-1998-2006-2e32a3e273ab482b83970603539de06a"
+            >source</a
+          >
+          — license: CC BY (verify)
+        </li>
+      </ul>
+      <p>
+        Full manifest: <code>assets/sources/THIRD_PARTY_ASSET_MANIFEST.json</code>. Model prep contract:
+        <code>docs/MODEL_PREPARATION.md</code>.
+      </p>
+      <p>
+        When a prepared model is added, record title, author, source URL, license, license URL, and
+        changes (retopology, materials, LOD, compression, rigging) here.
+      </p>
+
+      <h2>Photography / reference</h2>
+      <p>
+        Third-party reference images remain under the licenses listed in
+        <code>assets/reference-photos/ATTRIBUTION.md</code>.
+      </p>
+
+      <h2>UI overlays</h2>
+      <p>
+        Grid, noise, wordmark, and icon SVGs under <code>public/assets/ui/</code> are project package
+        assets (see LICENSE_NOTES).
+      </p>
+
+      <hr />
+      <p class="meta">E46 Scroll Experience · attribution</p>
+    </main>
+  </body>
+</html>

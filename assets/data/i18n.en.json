@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "models": "Models",
+    "engines": "Engines",
+    "facelift": "Facelift",
+    "performance": "M3 / CSL",
+    "colors": "Colors",
+    "legacy": "Legacy"
+  },
+  "sections": {
+    "hero": {
+      "eyebrow": "01 / E46",
+      "title": "Form. Function. Driving pleasure.",
+      "body": "One generation, many characters."
+    },
+    "models": {
+      "eyebrow": "02 / Models",
+      "title": "One platform. Eight perspectives.",
+      "body": "Sedan, Touring, Coupé, Convertible, Compact, M3 Coupé, M3 Convertible and CSL."
+    },
+    "engines": {
+      "eyebrow": "03 / Engines",
+      "title": "Character begins beneath the hood.",
+      "body": "Four-cylinder, inline-six, diesel and the S54."
+    },
+    "facelift": {
+      "eyebrow": "04 / Evolution",
+      "title": "Changed in detail. Familiar in profile.",
+      "body": "Pre-facelift and facelift in one continuous front view."
+    },
+    "performance": {
+      "eyebrow": "05 / M",
+      "title": "Wider. More direct. More focused.",
+      "body": "M3, M3 Convertible and CSL sharpen the E46 idea."
+    },
+    "colors": {
+      "eyebrow": "06 / Colors",
+      "title": "Color as motion.",
+      "body": "Solid, metallic and Individual paints in one fluid spectrum."
+    },
+    "legacy": {
+      "eyebrow": "07 / Legacy",
+      "title": "More than an M3.",
+      "body": "A complete family between analogue mechanics and the digital age."
+    }
+  }
+}

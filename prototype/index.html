@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BMW E46 scroll experience prototype" />
+  <title>E46 Scroll Experience Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <div class="vehicle-layer" aria-hidden="true">
+    <img class="vehicle" src="assets/e46-vehicle-placeholder.svg" alt="" />
+  </div>
+
+  <header class="topbar">
+    <div class="brand">E46 <span>1998—2006</span></div>
+    <button class="language" type="button" aria-label="Switch language">DE <i></i> EN</button>
+  </header>
+
+  <aside class="paint-label" aria-live="off">
+    <small data-copy="colorLabel">AKTUELLE FARBE</small>
+    <strong id="paintName">Schwarz II</strong>
+    <span id="paintMeta">668 · STANDARD</span>
+  </aside>
+
+  <main id="story">
+    <section data-scene="hero">
+      <div class="copy">
+        <p class="eyebrow" data-key="hero.eyebrow">01 / E46</p>
+        <h1 data-key="hero.title">Form. Funktion. Fahrfreude.</h1>
+        <p data-key="hero.body">Eine Baureihe, viele Charaktere.</p>
+      </div>
+    </section>
+
+    <section data-scene="models">
+      <div class="copy">
+        <p class="eyebrow" data-key="models.eyebrow">02 / Modelle</p>
+        <h2 data-key="models.title">Eine Plattform. Acht Perspektiven.</h2>
+        <p data-key="models.body">Limousine, Touring, Coupé, Cabrio, Compact, M3 Coupé, M3 Cabrio und CSL.</p>
+      </div>
+    </section>
+
+    <section data-scene="engines">
+      <div class="copy">
+        <p class="eyebrow" data-key="engines.eyebrow">03 / Motorisierung</p>
+        <h2 data-key="engines.title">Der Charakter beginnt unter der Haube.</h2>
+        <p data-key="engines.body">Vierzylinder, Reihensechser, Diesel und der S54.</p>
+      </div>
+    </section>
+
+    <section data-scene="facelift">
+      <div class="copy">
+        <p class="eyebrow" data-key="facelift.eyebrow">04 / Evolution</p>
+        <h2 data-key="facelift.title">Verändert im Detail. Vertraut im Profil.</h2>
+        <p data-key="facelift.body">Vorfacelift und Facelift in einer durchgehenden Frontansicht.</p>
+      </div>
+    </section>
+
+    <section data-scene="performance">
+      <div class="copy">
+        <p class="eyebrow" data-key="performance.eyebrow">05 / M</p>
+        <h2 data-key="performance.title">Breiter. Direkter. Konsequenter.</h2>
+        <p data-key="performance.body">M3, M3 Cabrio und CSL schärfen die Idee des E46.</p>
+      </div>
+    </section>
+
+    <section data-scene="colors">
+      <div class="copy">
+        <p class="eyebrow" data-key="colors.eyebrow">06 / Farben</p>
+        <h2 data-key="colors.title">Farbe als Bewegung.</h2>
+        <p data-key="colors.body">Uni, Metallic und Individual in einem fließenden Spektrum.</p>
+      </div>
+    </section>
+
+    <section data-scene="legacy">
+      <div class="copy">
+        <p class="eyebrow" data-key="legacy.eyebrow">07 / Vermächtnis</p>
+        <h2 data-key="legacy.title">Mehr als ein M3.</h2>
+        <p data-key="legacy.body">Eine vollständige Familie zwischen analoger Mechanik und digitaler Moderne.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <script src="app.js"></script>
+</body>
+</html>

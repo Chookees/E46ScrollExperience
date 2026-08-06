@@ -1,0 +1,21 @@
+id,name_de,name_en,code,category,hex,position
+black-ii,Schwarz II,Black II,668,standard,#090A0C,0.0
+alpine-white-iii,Alpinweiß III,Alpine White III,300,standard,#E9E8E1,0.055
+titanium-silver,Titansilber Metallic,Titanium Silver Metallic,354,metallic,#AEB6BC,0.115
+silver-grey,Silbergrau Metallic,Silver Grey Metallic,A08,metallic,#747E83,0.17
+steel-grey,Stahlgrau Metallic,Steel Grey Metallic,400,metallic,#4D565B,0.225
+carbon-black,Carbonschwarz Metallic,Carbon Black Metallic,416,metallic,#101823,0.28
+orient-blue,Orientblau Metallic,Orient Blue Metallic,317,metallic,#10263C,0.335
+topaz-blue,Topasblau Metallic,Topaz Blue Metallic,364,metallic,#24557B,0.39
+mystic-blue,Mysticblau Metallic,Mystic Blue Metallic,A07,metallic,#3E6D96,0.445
+estoril-blue,Estorilblau Metallic,Estoril Blue Metallic,335,individual,#2868A0,0.5
+laguna-seca-blue,Laguna Seca Blau,Laguna Seca Blue,448,individual,#3B9AC0,0.555
+oxford-green,Oxfordgrün II Metallic,Oxford Green II Metallic,430,individual,#25483C,0.61
+phoenix-yellow,Phoenixgelb Metallic,Phoenix Yellow Metallic,445,individual,#A6A43B,0.665
+dakar-yellow,Dakar Gelb II,Dakar Yellow II,337,individual,#D8BE3C,0.72
+japan-red,Japanrot,Japan Red,438,individual,#B52A2F,0.775
+imola-red,Imolarot II,Imola Red II,405,individual,#8D1722,0.83
+mora,Mora Metallic,Mora Metallic,359,individual,#68465F,0.875
+velvet-blue,Velvet Blue Metallic,Velvet Blue Metallic,379,individual,#302A5A,0.92
+deep-blue-black,Blau-Schwarz Übergang,Blue-Black Transition,—,transition,#111724,0.965
+black-return,Schwarz II,Black II,668,standard,#090A0C,1.0

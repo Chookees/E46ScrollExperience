@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title">
+  <title id="title">Stylized E46-inspired placeholder vehicle</title>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8dde1"/><stop offset=".45" stop-color="#89939b"/><stop offset="1" stop-color="#323a40"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7aa0b7" stop-opacity=".7"/><stop offset="1" stop-color="#101820" stop-opacity=".95"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <ellipse cx="610" cy="520" rx="470" ry="46" fill="#000" opacity=".35" filter="url(#shadow)"/>
+  <g id="car">
+    <path id="body-shell" fill="url(#body)" stroke="#eef4f6" stroke-opacity=".45" stroke-width="3" d="M116 397c44-74 117-116 229-135l98-112c31-35 69-55 113-57l202-8c71-2 127 21 174 75l92 106c52 11 95 38 127 82l25 34-14 83H94l-5-38 27-30Z"/>
+    <path fill="url(#glass)" d="m382 249 89-104c23-26 52-40 87-42l102-4 5 141Zm304-150 75-3c54-2 98 15 136 57l82 91-292-4Z"/>
+    <path id="hood" fill="#aeb7bd" stroke="#f4f7f8" stroke-opacity=".35" stroke-width="3" d="m155 360 225-96 286-20-74 120-389 22Z"/>
+    <g id="front-prefacelift">
+      <ellipse cx="235" cy="377" rx="47" ry="25" fill="#dceaff" opacity=".72"/>
+      <ellipse cx="335" cy="365" rx="50" ry="26" fill="#dceaff" opacity=".72"/>
+      <rect x="405" y="350" width="49" height="77" rx="20" fill="#11171b" stroke="#dce4e8"/>
+      <rect x="461" y="347" width="49" height="80" rx="20" fill="#11171b" stroke="#dce4e8"/>
+    </g>
+    <g id="front-facelift" opacity="0">
+      <path d="M184 366q55-42 115-11l-12 42q-63 5-103-8Z" fill="#dceaff" opacity=".8"/>
+      <path d="M295 352q63-25 116 13l-10 38q-63 4-108-10Z" fill="#dceaff" opacity=".8"/>
+      <rect x="413" y="344" width="44" height="84" rx="18" fill="#11171b" stroke="#dce4e8"/>
+      <rect x="463" y="342" width="44" height="86" rx="18" fill="#11171b" stroke="#dce4e8"/>
+    </g>
+    <path d="M143 424h948l-19 58H122Z" fill="#1d252a"/>
+    <circle cx="304" cy="465" r="105" fill="#15191c" stroke="#aeb8be" stroke-width="12"/>
+    <circle cx="304" cy="465" r="55" fill="#66737b" stroke="#dfe7eb" stroke-width="8"/>
+    <circle cx="914" cy="465" r="105" fill="#15191c" stroke="#aeb8be" stroke-width="12"/>
+    <circle cx="914" cy="465" r="55" fill="#66737b" stroke="#dfe7eb" stroke-width="8"/>
+    <path d="M529 365h395" stroke="#eef4f6" stroke-opacity=".32" stroke-width="3"/>
+    <path d="M584 257v181M756 242v196" stroke="#eef4f6" stroke-opacity=".22" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "black-ii",
+    "name_de": "Schwarz II",
+    "name_en": "Black II",
+    "code": "668",
+    "category": "standard",
+    "hex": "#090A0C",
+    "position": 0.0
+  },
+  {
+    "id": "alpine-white-iii",
+    "name_de": "Alpinweiß III",
+    "name_en": "Alpine White III",
+    "code": "300",
+    "category": "standard",
+    "hex": "#E9E8E1",
+    "position": 0.055
+  },
+  {
+    "id": "titanium-silver",
+    "name_de": "Titansilber Metallic",
+    "name_en": "Titanium Silver Metallic",
+    "code": "354",
+    "category": "metallic",
+    "hex": "#AEB6BC",
+    "position": 0.115
+  },
+  {
+    "id": "silver-grey",
+    "name_de": "Silbergrau Metallic",
+    "name_en": "Silver Grey Metallic",
+    "code": "A08",
+    "category": "metallic",
+    "hex": "#747E83",
+    "position": 0.17
+  },
+  {
+    "id": "steel-grey",
+    "name_de": "Stahlgrau Metallic",
+    "name_en": "Steel Grey Metallic",
+    "code": "400",
+    "category": "metallic",
+    "hex": "#4D565B",
+    "position": 0.225
+  },
+  {
+    "id": "carbon-black",
+    "name_de": "Carbonschwarz Metallic",
+    "name_en": "Carbon Black Metallic",
+    "code": "416",
+    "category": "metallic",
+    "hex": "#101823",
+    "position": 0.28
+  },
+  {
+    "id": "orient-blue",
+    "name_de": "Orientblau Metallic",
+    "name_en": "Orient Blue Metallic",
+    "code": "317",
+    "category": "metallic",
+    "hex": "#10263C",
+    "position": 0.335
+  },
+  {
+    "id": "topaz-blue",
+    "name_de": "Topasblau Metallic",
+    "name_en": "Topaz Blue Metallic",
+    "code": "364",
+    "category": "metallic",
+    "hex": "#24557B",
+    "position": 0.39
+  },
+  {
+    "id": "mystic-blue",
+    "name_de": "Mysticblau Metallic",
+    "name_en": "Mystic Blue Metallic",
+    "code": "A07",
+    "category": "metallic",
+    "hex": "#3E6D96",
+    "position": 0.445
+  },
+  {
+    "id": "estoril-blue",
+    "name_de": "Estorilblau Metallic",
+    "name_en": "Estoril Blue Metallic",
+    "code": "335",
+    "category": "individual",
+    "hex": "#2868A0",
+    "position": 0.5
+  },
+  {
+    "id": "laguna-seca-blue",
+    "name_de": "Laguna Seca Blau",
+    "name_en": "Laguna Seca Blue",
+    "code": "448",
+    "category": "individual",
+    "hex": "#3B9AC0",
+    "position": 0.555
+  },
+  {
+    "id": "oxford-green",
+    "name_de": "Oxfordgrün II Metallic",
+    "name_en": "Oxford Green II Metallic",
+    "code": "430",
+    "category": "individual",
+    "hex": "#25483C",
+    "position": 0.61
+  },
+  {
+    "id": "phoenix-yellow",
+    "name_de": "Phoenixgelb Metallic",
+    "name_en": "Phoenix Yellow Metallic",
+    "code": "445",
+    "category": "individual",
+    "hex": "#A6A43B",
+    "position": 0.665
+  },
+  {
+    "id": "dakar-yellow",
+    "name_de": "Dakar Gelb II",
+    "name_en": "Dakar Yellow II",
+    "code": "337",
+    "category": "individual",
+    "hex": "#D8BE3C",
+    "position": 0.72
+  },
+  {
+    "id": "japan-red",
+    "name_de": "Japanrot",
+    "name_en": "Japan Red",
+    "code": "438",
+    "category": "individual",
+    "hex": "#B52A2F",
+    "position": 0.775
+  },
+  {
+    "id": "imola-red",
+    "name_de": "Imolarot II",
+    "name_en": "Imola Red II",
+    "code": "405",
+    "category": "individual",
+    "hex": "#8D1722",
+    "position": 0.83
+  },
+  {
+    "id": "mora",
+    "name_de": "Mora Metallic",
+    "name_en": "Mora Metallic",
+    "code": "359",
+    "category": "individual",
+    "hex": "#68465F",
+    "position": 0.875
+  },
+  {
+    "id": "velvet-blue",
+    "name_de": "Velvet Blue Metallic",
+    "name_en": "Velvet Blue Metallic",
+    "code": "379",
+    "category": "individual",
+    "hex": "#302A5A",
+    "position": 0.92
+  },
+  {
+    "id": "deep-blue-black",
+    "name_de": "Blau-Schwarz Übergang",
+    "name_en": "Blue-Black Transition",
+    "code": "—",
+    "category": "transition",
+    "hex": "#111724",
+    "position": 0.965
+  },
+  {
+    "id": "black-return",
+    "name_de": "Schwarz II",
+    "name_en": "Black II",
+    "code": "668",
+    "category": "standard",
+    "hex": "#090A0C",
+    "position": 1.0
+  }
+]

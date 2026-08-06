@@ -1,0 +1,512 @@
+:root {
+  --scene: #090a0c;
+  --scene-text-bg: rgb(8 10 12);
+  --text: #f4f7f8;
+  --muted: rgba(244, 247, 248, 0.62);
+  --line: rgba(244, 247, 248, 0.16);
+  --focus: #f4f7f8;
+  --bp-desktop: 1180px;
+  --bp-mobile: 760px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #07090b;
+  color: var(--text);
+  font-family: "Neue Haas Grotesk Display", Univers, "Helvetica Neue", "Arial Narrow", sans-serif;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+.app {
+  min-height: 100%;
+}
+
+.app.is-reduced-motion .background {
+  transition: background 550ms ease;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 100;
+  padding: 8px 12px;
+  background: #07090b;
+  border: 1px solid var(--line);
+}
+
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -5;
+  background:
+    radial-gradient(circle at 76% 25%, color-mix(in oklab, var(--scene), white 18%), transparent 37%),
+    linear-gradient(
+      160deg,
+      color-mix(in oklab, var(--scene), black 28%),
+      color-mix(in oklab, var(--scene), black 70%)
+    );
+}
+
+.grid {
+  position: fixed;
+  inset: 0;
+  z-index: -4;
+  background: url("/assets/ui/grid-overlay.svg") repeat;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  background: url("/assets/ui/noise-overlay.svg") repeat;
+  mix-blend-mode: soft-light;
+  opacity: 0.23;
+}
+
+.canvas-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  transform: translate3d(20vw, -7vh, 0);
+  transform-origin: 74% 32%;
+}
+
+.canvas-layer canvas {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.poster-layer {
+  display: grid;
+  place-items: center;
+}
+
+.poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.poster-status {
+  position: absolute;
+  right: 3vw;
+  top: 88px;
+  font: 500 10px/1.2 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.topbar {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 72px;
+  padding: 0 3vw;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(10px);
+  background: linear-gradient(rgba(5, 8, 10, 0.48), transparent);
+}
+
+.brand {
+  font-size: 23px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  flex: 0 0 auto;
+}
+
+.brand span {
+  margin-left: 12px;
+  font-family: ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.14em;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  justify-content: center;
+  flex: 1 1 auto;
+  max-width: 58vw;
+}
+
+.section-nav a {
+  font: 500 10px/1 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.section-nav a[aria-current="true"] {
+  color: var(--text);
+}
+
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.language {
+  color: var(--text);
+  font: 600 11px/1 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 6px;
+}
+
+.language span {
+  opacity: 0.45;
+}
+
+.language span.is-active {
+  opacity: 1;
+}
+
+.language i {
+  display: inline-block;
+  height: 14px;
+  width: 1px;
+  margin: 0 10px;
+  background: var(--line);
+  vertical-align: middle;
+}
+
+.icon-btn,
+.text-btn {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 500 10px/1 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rm-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+main {
+  position: relative;
+  z-index: 5;
+}
+
+section {
+  min-height: 118vh;
+  display: flex;
+  align-items: center;
+  padding: 12vh 4vw 10vh;
+}
+
+section:first-child {
+  min-height: 130vh;
+}
+
+.copy {
+  /* Design §4.2 / F-QA-005: 34–40vw on ≥1180; no small px ceiling (ultrawide) */
+  width: clamp(34vw, 38vw, 40vw);
+  max-width: 40%;
+  padding: 30px 26px 32px 0;
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--scene-text-bg) 88%, transparent),
+    color-mix(in oklab, var(--scene-text-bg) 40%, transparent) 72%,
+    transparent
+  );
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+  font: 500 11px/1.2 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  max-width: 12ch;
+  font-weight: 370;
+  letter-spacing: -0.035em;
+  line-height: 0.97;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(54px, 6.2vw, 106px);
+}
+
+h2 {
+  font-size: clamp(45px, 5vw, 82px);
+}
+
+.copy > p:last-child {
+  max-width: 44ch;
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: clamp(16px, 1.45vw, 21px);
+  line-height: 1.55;
+}
+
+.paint-label {
+  position: fixed;
+  right: 3vw;
+  bottom: 5vh;
+  z-index: 30;
+  display: grid;
+  justify-items: end;
+  gap: 5px;
+  text-align: right;
+  transition: opacity 200ms ease;
+}
+
+.paint-label small,
+.paint-label span {
+  font: 500 10px/1.2 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.paint-label strong {
+  font-size: 18px;
+  font-weight: 450;
+}
+
+.progress {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: #fff;
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+.site-footer {
+  padding: 8vh 4vw 12vh;
+  border-top: 1px solid var(--line);
+  font: 500 11px/1.4 ui-monospace, "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.site-footer a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.perf-hud {
+  position: fixed;
+  left: 12px;
+  bottom: 16px;
+  z-index: 50;
+  padding: 8px 10px;
+  font: 500 10px/1.35 ui-monospace, Consolas, monospace;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 1px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Tablet 760–1179 */
+@media (max-width: 1179px) and (min-width: 760px) {
+  .canvas-layer {
+    transform: translate3d(16vw, 2vh, 0);
+    transform-origin: 72% 40%;
+  }
+
+  .section-nav {
+    max-width: 42vw;
+    gap: 8px 10px;
+  }
+
+  .section-nav a {
+    font-size: 9px;
+  }
+
+  .copy {
+    width: min(42vw, 480px);
+    max-width: 46%;
+  }
+}
+
+/* Mobile <760 — vehicle behind text */
+@media (max-width: 759px) {
+  .topbar {
+    height: 60px;
+    padding: 0 18px;
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 60px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .section-nav {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px 12px;
+  }
+
+  .canvas-layer {
+    z-index: 2;
+    transform: translate3d(8vw, 4vh, 0) scale(1.4);
+    transform-origin: 59% 38%;
+    opacity: 0.66;
+  }
+
+  main {
+    z-index: 5;
+  }
+
+  section {
+    min-height: 125vh;
+    padding: 14vh 20px 12vh;
+    align-items: center;
+  }
+
+  .copy {
+    width: 100%;
+    max-width: none;
+    padding: 26px 18px 30px 0;
+    background: linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--scene) 24%, rgba(3, 6, 9, 0.92)),
+      rgba(3, 6, 9, 0.56) 68%,
+      transparent
+    );
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.58);
+  }
+
+  h1 {
+    font-size: clamp(52px, 15vw, 74px);
+  }
+
+  h2 {
+    font-size: clamp(44px, 13vw, 66px);
+  }
+
+  .copy > p:last-child {
+    max-width: 30ch;
+    font-size: 17px;
+  }
+
+  .paint-label {
+    right: 18px;
+    bottom: 20px;
+  }
+
+  .paint-label small {
+    display: none;
+  }
+
+  .paint-label strong {
+    font-size: 14px;
+  }
+
+  .rm-controls .text-btn:not(:first-child) {
+    font-size: 9px;
+    min-width: 24px;
+    padding: 0 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-layer {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .app .background {
+    transition: background 550ms ease;
+  }
+}

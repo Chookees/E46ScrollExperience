@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "overview": "Übersicht",
+    "models": "Modelle",
+    "engines": "Motorisierung",
+    "facelift": "Facelift",
+    "performance": "M3 / CSL",
+    "colors": "Farben",
+    "legacy": "Vermächtnis"
+  },
+  "sections": {
+    "hero": {
+      "eyebrow": "01 / E46",
+      "title": "Form. Funktion. Fahrfreude.",
+      "body": "Eine Baureihe, viele Charaktere."
+    },
+    "models": {
+      "eyebrow": "02 / Modelle",
+      "title": "Eine Plattform. Acht Perspektiven.",
+      "body": "Limousine, Touring, Coupé, Cabrio, Compact, M3 Coupé, M3 Cabrio und CSL."
+    },
+    "engines": {
+      "eyebrow": "03 / Motorisierung",
+      "title": "Der Charakter beginnt unter der Haube.",
+      "body": "Vierzylinder, Reihensechser, Diesel und der S54."
+    },
+    "facelift": {
+      "eyebrow": "04 / Evolution",
+      "title": "Verändert im Detail. Vertraut im Profil.",
+      "body": "Vorfacelift und Facelift in einer durchgehenden Frontansicht."
+    },
+    "performance": {
+      "eyebrow": "05 / M",
+      "title": "Breiter. Direkter. Konsequenter.",
+      "body": "M3, M3 Cabrio und CSL schärfen die Idee des E46."
+    },
+    "colors": {
+      "eyebrow": "06 / Farben",
+      "title": "Farbe als Bewegung.",
+      "body": "Uni, Metallic und Individual in einem fließenden Spektrum."
+    },
+    "legacy": {
+      "eyebrow": "07 / Vermächtnis",
+      "title": "Mehr als ein M3.",
+      "body": "Eine vollständige Familie zwischen analoger Mechanik und digitaler Moderne."
+    }
+  }
+}

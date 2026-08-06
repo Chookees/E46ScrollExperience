@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hero",
+    "from": 0.0,
+    "to": 0.12,
+    "vehicle": "sedan",
+    "camera": "heroThreeQuarter",
+    "event": "settleUpperRight"
+  },
+  {
+    "id": "models",
+    "from": 0.12,
+    "to": 0.3,
+    "vehicle": "familySequence",
+    "camera": "familySideBias",
+    "event": "variantCrossfade"
+  },
+  {
+    "id": "engines",
+    "from": 0.3,
+    "to": 0.47,
+    "vehicle": "sedan",
+    "camera": "hoodToEngine",
+    "event": "hoodOpen"
+  },
+  {
+    "id": "facelift",
+    "from": 0.47,
+    "to": 0.61,
+    "vehicle": "sedan",
+    "camera": "frontLocked",
+    "event": "faceliftBlend"
+  },
+  {
+    "id": "performance",
+    "from": 0.61,
+    "to": 0.75,
+    "vehicle": "m3ToCsl",
+    "camera": "lowThreeQuarter",
+    "event": "performanceEvolution"
+  },
+  {
+    "id": "colors",
+    "from": 0.75,
+    "to": 0.93,
+    "vehicle": "m3Csl",
+    "camera": "paintShowcase",
+    "event": "continuousColorTravel"
+  },
+  {
+    "id": "legacy",
+    "from": 0.93,
+    "to": 1.0,
+    "vehicle": "coupe",
+    "camera": "returnHero",
+    "event": "closeAndResolve"
+  }
+]
