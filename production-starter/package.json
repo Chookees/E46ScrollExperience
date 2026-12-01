@@ -24,7 +24,10 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.4",
     "typescript": "^7.0.2",
-    "vite": "^8.1.5",
+    "vite": "8.3.7",
     "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1"
   }
 }
